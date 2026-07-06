@@ -74,7 +74,7 @@ function setupCreatePost() {
     formData.append("caption", caption);
 
     try {
-      const post = await api.post("/posts", formData);
+      const post = await api.post("/api/posts", formData);
       const feedContainer = document.getElementById("feedContainer");
       const emptyFeed = document.getElementById("emptyFeed");
 
@@ -99,7 +99,7 @@ function setupCreatePost() {
 
 async function loadStories() {
   try {
-    const users = await api.get("/users/stories/list");
+    const users = await api.get("/api/users/stories/list");
     const container = document.getElementById("storiesContainer");
 
     container.innerHTML = users
@@ -224,7 +224,7 @@ async function loadNotifications() {
   const list = document.getElementById("notificationList");
 
   try {
-    const notifications = await api.get("/notifications");
+    const notifications = await api.get("/api/notifications");
 
     if (!notifications.length) {
       list.innerHTML = '<div class="notification-empty">No notifications yet</div>';

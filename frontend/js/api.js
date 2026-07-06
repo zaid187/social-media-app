@@ -1,4 +1,4 @@
-const API_BASE = "https://social-media-app-jjph.onrender.com";
+const API_BASE = "https://social-media-app-jjph.onrender.com/api";
 const UPLOAD_BASE = "https://social-media-app-jjph.onrender.com";
 
 const api = {

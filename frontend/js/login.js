@@ -14,7 +14,7 @@ loginForm.addEventListener("submit", async (e) => {
   loginSpinner.classList.remove("hidden");
 
   try {
-    const data = await api.post("/api/auth/login", { email, password });
+    const data = await api.post("/auth/login", { email, password });
     saveAuth(data.token, data.user);
     showToast("Welcome back!", "success");
     setTimeout(() => {

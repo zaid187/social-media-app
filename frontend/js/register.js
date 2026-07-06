@@ -61,7 +61,7 @@ registerForm.addEventListener("submit", async (e) => {
   registerSpinner.classList.remove("hidden");
 
   try {
-    const data = await api.post("/api/auth/register", {
+    const data = await api.post("/auth/register", {
       name,
       username,
       email,

@@ -1,5 +1,5 @@
-const API_BASE = "http://localhost:5001/api";
-const UPLOAD_BASE = "http://localhost:5001";
+const API_BASE = "https://social-media-app-jjph.onrender.com";
+const UPLOAD_BASE = "https://social-media-app-jjph.onrender.com";
 
 const api = {
   async request(endpoint, options = {}) {
